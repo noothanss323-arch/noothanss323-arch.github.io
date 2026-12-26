@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.noothan.midicommander",
+        "sha256_cert_fingerprints": ["F0:14:D2:2F:58:BF:EE:7B:08:EF:09:DA:E0:B2:A6:7D:9D:99:65:E6:23:E6:21:FE:07:8A:BC:AB:39:9A:4E:64"]
+      }
+    }]
